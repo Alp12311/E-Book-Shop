@@ -4,6 +4,9 @@
   "private": true,
   "description": "Single-product e-book shop with Netlify Functions and Stripe Checkout",
   "dependencies": {
-    "stripe": "^17.5.0"
+    "stripe": "^23.3.0"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^7.0.0"
   }
 }
